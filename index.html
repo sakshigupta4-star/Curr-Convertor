@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Currency Convertor</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+</head>
+<body>
+ 
+    <!-- floating background currency symbols -->
+    <div class="bg-symbols">
+        <span>$</span>
+        <span>€</span>
+        <span>₹</span>
+        <span>£</span>
+        <span>¥</span>
+        <span>$</span>
+    </div>
+ 
+    <div class="container">
+        <h2>Currency Converter</h2>
+        <p class="subtitle">Convert currencies instantly with live exchange rates</p>
+ 
+        <form>
+            <p>Enter Amount</p>
+            <input value="1" type="text">
+        </form>
+ 
+        <div class="dropdown">
+           <div class="from">
+            <p>From</p>
+            <div class="select-container">
+                <img src="https://flagsapi.com/US/flat/64.png">
+                <div class="sc">
+                    <select name="from">
+                    </select>
+                </div>
+            </div>
+           </div>
+ 
+           <div class="exchange-icon">
+              <i class="fa-solid fa-right-left" style="color: rgb(255, 255, 255);"></i>
+           </div>
+ 
+           <div class="to">
+               <p>To</p>
+               <div class="select-container">
+                 <img src="https://flagsapi.com/IN/flat/64.png">
+                 <div class="sc">
+                    <select name="to">
+                    </select>
+                 </div>
+            </div>
+           </div>
+        </div>
+ 
+        <div class="msg-card">
+            <div class="msg">
+                1USD = 90INR
+            </div>
+            <span class="live-indicator"><span class="dot"></span>Live</span>
+        </div>
+ 
+        <div class="btn">
+            <button>Get Exchange Rate</button>
+        </div>
+    </div>
+ 
+    <script src="code.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
